@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OBD Dash</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><h1>OBD Dash</h1><span><i id="dot"></i><b id="stt">Offline</b></span></header>
+<div class="bar"><button id="bc" class="pri">Connect ELM327</button><button id="bdm">Demo</button></div>
+<div class="gg"><canvas id="gs"></canvas><canvas id="gr"></canvas></div>
+<section class="card"><div class="row"><b>Misfires <small>(this drive cycle)</small></b><span id="mt" class="big">—</span></div><div id="mc"></div><small id="ms"></small></section>
+<div id="tiles"></div>
+<section class="card">
+ <div class="row"><b>Chart</b><select id="win"><option value="30">30 s</option><option value="60" selected>1 min</option><option value="300">5 min</option></select></div>
+ <div id="vb" hidden><span id="vn"></span><button class="sm" id="vx">Back to live</button></div>
+ <canvas id="cv"></canvas>
+ <small>Tap a tile to add or remove it from the chart, or tap its name (▾) to change what it shows. Each line is scaled to its own range.</small>
+</section>
+<section class="card"><div class="row"><button id="br">● Record</button><span id="rs">Not recording</span></div></section>
+<section class="card"><b>Saved sessions</b><div id="sl"></div><textarea id="out" hidden readonly></textarea></section>
+<p id="log">Needs Chrome on Android and a Bluetooth Low Energy ELM327 adapter. Try Demo first.</p>
+</main>
+<script src="app.js"></script></body></html>
